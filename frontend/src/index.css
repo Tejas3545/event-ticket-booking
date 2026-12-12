@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-serif: Georgia, "Times New Roman", Times, serif;
+
+  --color-paper: #f7f6f3;
+  --color-surface: #ffffff;
+  --color-line: #e4e2dd;
+  --color-ink: #1d1d1b;
+  --color-muted: #6e6c66;
+  --color-danger: #8f2d24;
+}
+
+html,
+body {
+  background-color: #f7f6f3;
+  color: #1d1d1b;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
