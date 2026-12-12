@@ -9,7 +9,7 @@ from . import models  # noqa: F401  (registers ORM tables before create_all)
 from .config import ADMIN_EMAIL, ADMIN_PASSWORD, CORS_ORIGINS
 from .database import Base, SessionLocal, engine
 from .errors import BusinessError
-from .routers import auth, events
+from .routers import auth, bookings, events
 from .services.user_service import UserService
 
 
@@ -30,7 +30,7 @@ def create_app() -> FastAPI:
         allow_methods=["*"],
         allow_headers=["*"],
     )
-    for router in (auth.router, events.router):
+    for router in (auth.router, events.router, bookings.router):
         app.include_router(router)
 
     @app.exception_handler(BusinessError)
